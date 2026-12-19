@@ -1,3 +1,8 @@
+<!-- imported-from-upstream -->
+**Originally created by [@Shopify](https://github.com/Shopify) in [Shopify/restyle](https://github.com/Shopify/restyle).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 ![Restyle Image](./Restyle.png)
 
 <div align="center">
